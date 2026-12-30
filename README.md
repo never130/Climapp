@@ -59,7 +59,7 @@ The client will call the serverless function at `/.netlify/functions/openweather
 
 Made by Ever Loza (GitHub: @never130)
 
-Portfolio: https://everloza-porfolio.netlify.app/
+Portfolio: https://everloza.dev
 
 Ever Loza — Software & AI Developer
 
